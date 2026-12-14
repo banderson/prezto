@@ -96,8 +96,3 @@ compinit -u
 [ -f ~/.zprezto-contrib/fzf-tab/fzf-tab.plugin.zsh ] && source ~/.zprezto-contrib/fzf-tab/fzf-tab.plugin.zsh
 
 eval "$(_SQLITE_UTILS_COMPLETE=zsh_source sqlite-utils)"
-
-# =============================================================
-
-# Added by nex: https://git.hubteam.com/HubSpot/nex
-. ~/.hubspot/shellrc
